@@ -218,10 +218,6 @@ Kiểm tra tích 2 ma trận $A, B$ có bằng $C$ không trong $O(k n^2)$ với
 #file("graph/GlobalMinCut.h", description: [
   Tìm lát cắt cực tiểu trong đồ thị vô hướng trong $O(V^3)$.
 ])
-#file(
-  "graph/Cliques.h",
-  description: [Duyệt clique hoặc tìm nhanh clique lớn nhất để giải MIS của phần bù trong $O(3^(n/3))$.],
-)
 // #file("graph/DirectedMST.h", description: [
 //   Trả về giá trị và các cạnh của cây khung nhỏ nhất trên đồ thị có hướng với đỉnh nguồn cho trước trong $O(E log V)$. Nếu không tồn tại in ra `-1`.
 // ])
