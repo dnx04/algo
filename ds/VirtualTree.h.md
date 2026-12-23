@@ -1,7 +1,7 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':x:'
+  - icon: ':question:'
     path: ds/HLD.h
     title: ds/HLD.h
   _extendedRequiredBy: []

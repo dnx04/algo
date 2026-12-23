@@ -18,16 +18,16 @@ data:
   - icon: ':heavy_check_mark:'
     path: tests/Exp_of_FPS.test.cpp
     title: tests/Exp_of_FPS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Inv_of_FPS.test.cpp
     title: tests/Inv_of_FPS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Partition_Function.test.cpp
     title: tests/Partition_Function.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Pow_of_FPS.test.cpp
     title: tests/Pow_of_FPS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Product_of_Polynomial_Sequence.test.cpp
     title: tests/Product_of_Polynomial_Sequence.test.cpp
   - icon: ':x:'
@@ -182,19 +182,19 @@ data:
   timestamp: '2026-10-03 15:27:40+00:00'
   verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
-  - tests/Stirling_Number_2nd_fixed_K.test.cpp
+  - tests/Convolution.test.cpp
+  - tests/Exp_of_FPS.test.cpp
+  - tests/p_Subset_Sum.test.cpp
   - tests/Bernoulli_Number.test.cpp
+  - tests/Pow_of_FPS.test.cpp
+  - tests/Bell_Number.test.cpp
   - tests/Inv_of_FPS.test.cpp
   - tests/Product_of_Polynomial_Sequence.test.cpp
-  - tests/Stirling_Number_2nd.test.cpp
-  - tests/Convolution.test.cpp
-  - tests/Bell_Number.test.cpp
-  - tests/p_Subset_Sum.test.cpp
-  - tests/Stirling_Number_1st.test.cpp
-  - tests/Pow_of_FPS.test.cpp
-  - tests/Exp_of_FPS.test.cpp
+  - tests/Stirling_Number_2nd_fixed_K.test.cpp
   - tests/Partition_Function.test.cpp
   - tests/Stirling_Number_1st_fixed_K.test.cpp
+  - tests/Stirling_Number_2nd.test.cpp
+  - tests/Stirling_Number_1st.test.cpp
 documentation_of: math/Poly.h
 layout: document
 redirect_from:

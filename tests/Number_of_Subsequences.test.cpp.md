@@ -4,10 +4,10 @@ data:
   - icon: ':question:'
     path: math/ModInt.h
     title: math/ModInt.h
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: misc/Compressor.h
     title: misc/Compressor.h
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: misc/CountSubseq.h
     title: misc/CountSubseq.h
   - icon: ':question:'
@@ -15,9 +15,9 @@ data:
     title: misc/macros.h
   _extendedRequiredBy: []
   _extendedVerifiedWith: []
-  _isVerificationFailed: true
+  _isVerificationFailed: false
   _pathExtension: cpp
-  _verificationStatusIcon: ':x:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
     PROBLEM: https://judge.yosupo.jp/problem/number_of_subsequences
@@ -93,7 +93,7 @@ data:
   path: tests/Number_of_Subsequences.test.cpp
   requiredBy: []
   timestamp: '2026-10-03 15:27:40+00:00'
-  verificationStatus: TEST_WRONG_ANSWER
+  verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: tests/Number_of_Subsequences.test.cpp
 layout: document

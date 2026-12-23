@@ -70,8 +70,8 @@ data:
   timestamp: '2025-11-20 17:14:03+07:00'
   verificationStatus: LIBRARY_ALL_WA
   verifiedWith:
-  - tests/Range_Affine_Point_Get.test.cpp
   - tests/Range_Affine_Range_Sum.test.cpp
+  - tests/Range_Affine_Point_Get.test.cpp
 documentation_of: ds/LazySegTree.h
 layout: document
 redirect_from:

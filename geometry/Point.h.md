@@ -14,7 +14,7 @@ data:
   - icon: ':warning:'
     path: geometry/CircleTangents.h
     title: geometry/CircleTangents.h
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: geometry/Circumcircle.h
     title: geometry/Circumcircle.h
   - icon: ':heavy_check_mark:'
@@ -47,7 +47,7 @@ data:
   - icon: ':warning:'
     path: geometry/LinearTransformation.h
     title: geometry/LinearTransformation.h
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: geometry/MinimumEnclosingCircle.h
     title: geometry/MinimumEnclosingCircle.h
   - icon: ':warning:'
@@ -87,7 +87,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: tests/Furthest_Pair_of_Points.test.cpp
     title: tests/Furthest_Pair_of_Points.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Minimum_Enclosing_Circle.test.cpp
     title: tests/Minimum_Enclosing_Circle.test.cpp
   - icon: ':x:'
@@ -141,40 +141,40 @@ data:
   isVerificationFile: false
   path: geometry/Point.h
   requiredBy:
-  - geometry/LineIntersection.h
-  - geometry/Minkowski.h
-  - geometry/Circumcircle.h
-  - geometry/HullDiameter.h
   - geometry/PolygonArea.h
-  - geometry/CircleLine.h
-  - geometry/PolygonCenter.h
+  - geometry/Circumcircle.h
+  - geometry/OnSegment.h
+  - geometry/LineHullIntersection.h
+  - geometry/InsidePolygon.h
+  - geometry/LineDistance.h
   - geometry/PointInsideHull.h
   - geometry/ClosestPair.h
-  - geometry/SegmentIntersection.h
-  - geometry/SideOf.h
-  - geometry/SegmentDistance.h
-  - geometry/OnSegment.h
-  - geometry/HalfplaneSet.h
-  - geometry/LineHullIntersection.h
-  - geometry/LineProjectionReflection.h
-  - geometry/CircleTangents.h
-  - geometry/ConvexHull.h
-  - geometry/TrianglePointCount.h
-  - geometry/LineDistance.h
-  - geometry/InsidePolygon.h
+  - geometry/HullDiameter.h
+  - geometry/CircleLine.h
   - geometry/CirclePolygonIntersection.h
-  - geometry/MinimumEnclosingCircle.h
-  - geometry/LinearTransformation.h
+  - geometry/ConvexHull.h
+  - geometry/SideOf.h
+  - geometry/SegmentIntersection.h
   - geometry/CircleIntersection.h
+  - geometry/LinearTransformation.h
+  - geometry/LineIntersection.h
+  - geometry/CircleTangents.h
+  - geometry/SegmentDistance.h
+  - geometry/LineProjectionReflection.h
+  - geometry/HalfplaneSet.h
+  - geometry/MinimumEnclosingCircle.h
+  - geometry/Minkowski.h
+  - geometry/TrianglePointCount.h
+  - geometry/PolygonCenter.h
   timestamp: '2025-11-21 16:12:02+07:00'
   verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
   - tests/Sort_Points_by_Argument.test.cpp
-  - tests/Count_Points_in_Triangle.test.cpp
-  - tests/Closest_Pair_of_Points.test.cpp
-  - tests/Minimum_Enclosing_Circle.test.cpp
-  - tests/Static_Convex_Hull.test.cpp
   - tests/Furthest_Pair_of_Points.test.cpp
+  - tests/Minimum_Enclosing_Circle.test.cpp
+  - tests/Closest_Pair_of_Points.test.cpp
+  - tests/Static_Convex_Hull.test.cpp
+  - tests/Count_Points_in_Triangle.test.cpp
 documentation_of: geometry/Point.h
 layout: document
 redirect_from:

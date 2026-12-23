@@ -60,9 +60,6 @@ data:
   - icon: ':heavy_check_mark:'
     path: tests/Dominator_Tree.test.cpp
     title: tests/Dominator_Tree.test.cpp
-  - icon: ':x:'
-    path: tests/Enumerate_Cliques.test.cpp
-    title: tests/Enumerate_Cliques.test.cpp
   - icon: ':heavy_check_mark:'
     path: tests/Enumerate_Quotients.test.cpp
     title: tests/Enumerate_Quotients.test.cpp
@@ -87,85 +84,82 @@ data:
   - icon: ':heavy_check_mark:'
     path: tests/Furthest_Pair_of_Points.test.cpp
     title: tests/Furthest_Pair_of_Points.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/GCD_Convolution.test.cpp
     title: tests/GCD_Convolution.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/General_Matching.test.cpp
     title: tests/General_Matching.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Inv_of_FPS.test.cpp
     title: tests/Inv_of_FPS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/LCA.test.cpp
     title: tests/LCA.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/LCM_Convolution.test.cpp
     title: tests/LCM_Convolution.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/LIS.test.cpp
     title: tests/LIS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Line_Add_Get_Min.test.cpp
     title: tests/Line_Add_Get_Min.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Longest_Common_Substring.test.cpp
     title: tests/Longest_Common_Substring.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Matrix_Det.test.cpp
     title: tests/Matrix_Det.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Matrix_Inv.test.cpp
     title: tests/Matrix_Inv.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Matrix_Product.test.cpp
     title: tests/Matrix_Product.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Matrix_Solve_Linear.test.cpp
     title: tests/Matrix_Solve_Linear.test.cpp
-  - icon: ':x:'
-    path: tests/Maximum_Independent_Set.test.cpp
-    title: tests/Maximum_Independent_Set.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Min_of_Mod_of_Linear.test.cpp
     title: tests/Min_of_Mod_of_Linear.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Minimum_Enclosing_Circle.test.cpp
     title: tests/Minimum_Enclosing_Circle.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Number_of_Subsequences.test.cpp
     title: tests/Number_of_Subsequences.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Number_of_Substrings.test.cpp
     title: tests/Number_of_Substrings.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Partition_Function.test.cpp
     title: tests/Partition_Function.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Persistent_Unionfind.test.cpp
     title: tests/Persistent_Unionfind.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Point_Add_Range_Sum.test.cpp
     title: tests/Point_Add_Range_Sum.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Point_Set_Range_Composite.test.cpp
     title: tests/Point_Set_Range_Composite.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Point_Set_Range_Composite_Large.test.cpp
     title: tests/Point_Set_Range_Composite_Large.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Pow_of_FPS.test.cpp
     title: tests/Pow_of_FPS.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Pow_of_Matrix.test.cpp
     title: tests/Pow_of_Matrix.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Primality_Test.test.cpp
     title: tests/Primality_Test.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Primitive_Root.test.cpp
     title: tests/Primitive_Root.test.cpp
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/Product_of_Polynomial_Sequence.test.cpp
     title: tests/Product_of_Polynomial_Sequence.test.cpp
   - icon: ':x:'
@@ -290,85 +284,83 @@ data:
   timestamp: '2026-10-03 15:27:40+00:00'
   verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
-  - tests/Stirling_Number_2nd_fixed_K.test.cpp
-  - tests/Longest_Common_Substring.test.cpp
-  - tests/Biconnected_Components.test.cpp
-  - tests/Matrix_Solve_Linear.test.cpp
-  - tests/Find_Linear_Recurrence.test.cpp
-  - tests/Discrete_Logarithm.test.cpp
-  - tests/Range_Affine_Point_Get.test.cpp
-  - tests/Stern_Brocot.test.cpp
-  - tests/Sort_Points_by_Argument.test.cpp
-  - tests/Sum_of_Floor_of_Linear.test.cpp
-  - tests/SCC.test.cpp
-  - tests/Matrix_Product.test.cpp
-  - tests/Sum_of_Exponential_times_Polynomial.test.cpp
-  - tests/Dominator_Tree.test.cpp
-  - tests/Point_Set_Range_Composite_Large.test.cpp
-  - tests/Count_Points_in_Triangle.test.cpp
-  - tests/Enumerate_Quotients.test.cpp
-  - tests/Bernoulli_Number.test.cpp
-  - tests/Inv_of_FPS.test.cpp
   - tests/Bitwise_And_Convolution.test.cpp
-  - tests/Static_RMQ.test.cpp
-  - tests/Deque.test.cpp
-  - tests/Counting_Primes.test.cpp
-  - tests/Product_of_Polynomial_Sequence.test.cpp
-  - tests/Rational_Approximation.test.cpp
-  - tests/Stirling_Number_2nd.test.cpp
-  - tests/Assignment_Problem.test.cpp
   - tests/Convolution.test.cpp
-  - tests/Range_Affine_Range_Sum.test.cpp
-  - tests/Closest_Pair_of_Points.test.cpp
-  - tests/Sum_of_Exponential_times_Polynomial_limit.test.cpp
-  - tests/Matrix_Inv.test.cpp
-  - tests/Minimum_Enclosing_Circle.test.cpp
-  - tests/Static_Convex_Hull.test.cpp
-  - tests/Sum_of_Multiplicative_Function.test.cpp
-  - tests/Point_Set_Range_Composite.test.cpp
-  - tests/General_Matching.test.cpp
-  - tests/Factorize.test.cpp
-  - tests/Enumerate_Triangles.test.cpp
-  - tests/Vertex_Add_Path_Sum.test.cpp
-  - tests/Primality_Test.test.cpp
-  - tests/LCM_Convolution.test.cpp
-  - tests/Number_of_Substrings.test.cpp
-  - tests/Unionfind.test.cpp
-  - tests/Bell_Number.test.cpp
-  - tests/Bipartite_Matching_Dinic.test.cpp
-  - tests/Point_Add_Range_Sum.test.cpp
-  - tests/Derangement.test.cpp
-  - tests/Number_of_Subsequences.test.cpp
-  - tests/Persistent_Unionfind.test.cpp
-  - tests/Pow_of_Matrix.test.cpp
-  - tests/Deque_Operate_All_Composite.test.cpp
-  - tests/Matrix_Det.test.cpp
-  - tests/Bipartite_Matching_HopcroftKarp.test.cpp
-  - tests/Min_of_Mod_of_Linear.test.cpp
-  - tests/Primitive_Root.test.cpp
-  - tests/Two_Edges_CC.test.cpp
-  - tests/p_Subset_Sum.test.cpp
-  - tests/LCA.test.cpp
-  - tests/Maximum_Independent_Set.test.cpp
-  - tests/2_Sat.test.cpp
-  - tests/Enumerate_Cliques.test.cpp
-  - tests/Stirling_Number_1st.test.cpp
-  - tests/Pow_of_FPS.test.cpp
   - tests/Exp_of_FPS.test.cpp
   - tests/Suffix_Array.test.cpp
-  - tests/Partition_Function.test.cpp
-  - tests/Furthest_Pair_of_Points.test.cpp
-  - tests/GCD_Convolution.test.cpp
-  - tests/Bitwise_Subset_Convolution.test.cpp
-  - tests/Line_Add_Get_Min.test.cpp
-  - tests/Run_Enumerate.test.cpp
-  - tests/Z_Algorithm.test.cpp
-  - tests/Eulerian_Trail_Directed.test.cpp
-  - tests/LIS.test.cpp
-  - tests/Stirling_Number_1st_fixed_K.test.cpp
-  - tests/Sqrt_Mod.test.cpp
-  - tests/Bitwise_Xor_Convolution.test.cpp
+  - tests/Discrete_Logarithm.test.cpp
+  - tests/Sort_Points_by_Argument.test.cpp
+  - tests/p_Subset_Sum.test.cpp
+  - tests/Pow_of_Matrix.test.cpp
+  - tests/Matrix_Inv.test.cpp
+  - tests/Range_Affine_Range_Sum.test.cpp
   - tests/Eulerian_Trail_Undirected.test.cpp
+  - tests/Matrix_Product.test.cpp
+  - tests/Primality_Test.test.cpp
+  - tests/LCM_Convolution.test.cpp
+  - tests/Range_Affine_Point_Get.test.cpp
+  - tests/Bernoulli_Number.test.cpp
+  - tests/SCC.test.cpp
+  - tests/Static_RMQ.test.cpp
+  - tests/Biconnected_Components.test.cpp
+  - tests/Pow_of_FPS.test.cpp
+  - tests/Run_Enumerate.test.cpp
+  - tests/Furthest_Pair_of_Points.test.cpp
+  - tests/Sqrt_Mod.test.cpp
+  - tests/Minimum_Enclosing_Circle.test.cpp
+  - tests/Bell_Number.test.cpp
+  - tests/Inv_of_FPS.test.cpp
+  - tests/Deque_Operate_All_Composite.test.cpp
+  - tests/Product_of_Polynomial_Sequence.test.cpp
+  - tests/Deque.test.cpp
+  - tests/Counting_Primes.test.cpp
+  - tests/General_Matching.test.cpp
+  - tests/Primitive_Root.test.cpp
+  - tests/Vertex_Add_Path_Sum.test.cpp
+  - tests/Closest_Pair_of_Points.test.cpp
+  - tests/Bitwise_Subset_Convolution.test.cpp
+  - tests/Sum_of_Floor_of_Linear.test.cpp
+  - tests/Min_of_Mod_of_Linear.test.cpp
+  - tests/Static_Convex_Hull.test.cpp
+  - tests/Point_Set_Range_Composite.test.cpp
+  - tests/Eulerian_Trail_Directed.test.cpp
+  - tests/Derangement.test.cpp
+  - tests/GCD_Convolution.test.cpp
+  - tests/Sum_of_Exponential_times_Polynomial.test.cpp
+  - tests/Stirling_Number_2nd_fixed_K.test.cpp
+  - tests/Persistent_Unionfind.test.cpp
+  - tests/Partition_Function.test.cpp
+  - tests/Unionfind.test.cpp
+  - tests/Number_of_Substrings.test.cpp
+  - tests/LCA.test.cpp
+  - tests/Find_Linear_Recurrence.test.cpp
+  - tests/LIS.test.cpp
+  - tests/Enumerate_Triangles.test.cpp
+  - tests/Number_of_Subsequences.test.cpp
+  - tests/Longest_Common_Substring.test.cpp
+  - tests/Factorize.test.cpp
+  - tests/Bipartite_Matching_Dinic.test.cpp
+  - tests/Bipartite_Matching_HopcroftKarp.test.cpp
+  - tests/Sum_of_Multiplicative_Function.test.cpp
+  - tests/Two_Edges_CC.test.cpp
+  - tests/Z_Algorithm.test.cpp
+  - tests/Sum_of_Exponential_times_Polynomial_limit.test.cpp
+  - tests/Bitwise_Xor_Convolution.test.cpp
+  - tests/Rational_Approximation.test.cpp
+  - tests/2_Sat.test.cpp
+  - tests/Matrix_Solve_Linear.test.cpp
+  - tests/Stirling_Number_1st_fixed_K.test.cpp
+  - tests/Point_Add_Range_Sum.test.cpp
+  - tests/Point_Set_Range_Composite_Large.test.cpp
+  - tests/Dominator_Tree.test.cpp
+  - tests/Stirling_Number_2nd.test.cpp
+  - tests/Line_Add_Get_Min.test.cpp
+  - tests/Count_Points_in_Triangle.test.cpp
+  - tests/Enumerate_Quotients.test.cpp
+  - tests/Assignment_Problem.test.cpp
+  - tests/Stirling_Number_1st.test.cpp
+  - tests/Matrix_Det.test.cpp
+  - tests/Stern_Brocot.test.cpp
 documentation_of: misc/macros.h
 layout: document
 redirect_from:

@@ -48,8 +48,8 @@ data:
   timestamp: '2026-10-03 15:27:40+00:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - tests/Eulerian_Trail_Directed.test.cpp
   - tests/Eulerian_Trail_Undirected.test.cpp
+  - tests/Eulerian_Trail_Directed.test.cpp
 documentation_of: graph/EulerWalk.h
 layout: document
 redirect_from:

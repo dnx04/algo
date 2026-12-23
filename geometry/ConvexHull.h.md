@@ -55,8 +55,8 @@ data:
   timestamp: '2026-10-03 15:27:40+00:00'
   verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
-  - tests/Static_Convex_Hull.test.cpp
   - tests/Furthest_Pair_of_Points.test.cpp
+  - tests/Static_Convex_Hull.test.cpp
 documentation_of: geometry/ConvexHull.h
 layout: document
 redirect_from:

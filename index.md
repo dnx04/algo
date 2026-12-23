@@ -6,25 +6,25 @@ data:
     - icon: ':x:'
       path: ds/DSU.h
       title: ds/DSU.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: ds/DSURollback.h
       title: ds/DSURollback.h
-    - icon: ':x:'
+    - icon: ':question:'
       path: ds/Fenwick.h
       title: ds/Fenwick.h
-    - icon: ':x:'
+    - icon: ':question:'
       path: ds/HLD.h
       title: ds/HLD.h
     - icon: ':x:'
       path: ds/LazySegTree.h
       title: ds/LazySegTree.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: ds/LineContainer.h
       title: ds/LineContainer.h
     - icon: ':warning:'
       path: ds/Mo.h
       title: ds/Mo.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: ds/PersistentSegTree.h
       title: ds/PersistentSegTree.h
     - icon: ':x:'
@@ -33,7 +33,7 @@ data:
     - icon: ':heavy_check_mark:'
       path: ds/SWAD.h
       title: ds/SWAD.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: ds/SegTree.h
       title: ds/SegTree.h
     - icon: ':warning:'
@@ -56,7 +56,7 @@ data:
     - icon: ':warning:'
       path: geometry/CircleTangents.h
       title: geometry/CircleTangents.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: geometry/Circumcircle.h
       title: geometry/Circumcircle.h
     - icon: ':heavy_check_mark:'
@@ -92,7 +92,7 @@ data:
     - icon: ':warning:'
       path: geometry/LinearTransformation.h
       title: geometry/LinearTransformation.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: geometry/MinimumEnclosingCircle.h
       title: geometry/MinimumEnclosingCircle.h
     - icon: ':warning:'
@@ -139,9 +139,6 @@ data:
     - icon: ':warning:'
       path: graph/CentroidDecomposition.h
       title: graph/CentroidDecomposition.h
-    - icon: ':x:'
-      path: graph/Cliques.h
-      title: graph/Cliques.h
     - icon: ':heavy_check_mark:'
       path: graph/Dinic.h
       title: graph/Dinic.h
@@ -157,7 +154,7 @@ data:
     - icon: ':heavy_check_mark:'
       path: graph/EulerWalk.h
       title: graph/EulerWalk.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: graph/GeneralMatching.h
       title: graph/GeneralMatching.h
     - icon: ':warning:'
@@ -183,7 +180,7 @@ data:
       title: graph/SCC.h
   - name: math
     pages:
-    - icon: ':question:'
+    - icon: ':heavy_check_mark:'
       path: math/Affine.h
       title: math/Affine.h
     - icon: ':heavy_check_mark:'
@@ -192,7 +189,7 @@ data:
     - icon: ':warning:'
       path: math/CRT.h
       title: math/CRT.h
-    - icon: ':x:'
+    - icon: ':question:'
       path: math/DivModSum.h
       title: math/DivModSum.h
     - icon: ':heavy_check_mark:'
@@ -204,16 +201,16 @@ data:
     - icon: ':heavy_check_mark:'
       path: math/FST.h
       title: math/FST.h
-    - icon: ':question:'
+    - icon: ':heavy_check_mark:'
       path: math/Factor.h
       title: math/Factor.h
     - icon: ':warning:'
       path: math/Lagrange.h
       title: math/Lagrange.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: math/Matrix.h
       title: math/Matrix.h
-    - icon: ':question:'
+    - icon: ':heavy_check_mark:'
       path: math/MillerRabin.h
       title: math/MillerRabin.h
     - icon: ':question:'
@@ -240,7 +237,7 @@ data:
     - icon: ':warning:'
       path: math/XorBasis.h
       title: math/XorBasis.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: math/ZetaMobius.h
       title: math/ZetaMobius.h
   - name: misc
@@ -251,10 +248,10 @@ data:
     - icon: ':warning:'
       path: misc/CDQ.h
       title: misc/CDQ.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: misc/Compressor.h
       title: misc/Compressor.h
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: misc/CountSubseq.h
       title: misc/CountSubseq.h
     - icon: ':warning:'
@@ -307,7 +304,7 @@ data:
     - icon: ':warning:'
       path: strings/PalindromeTree.h
       title: strings/PalindromeTree.h
-    - icon: ':x:'
+    - icon: ':question:'
       path: strings/SuffixArray.h
       title: strings/SuffixArray.h
     - icon: ':x:'
@@ -373,9 +370,6 @@ data:
     - icon: ':heavy_check_mark:'
       path: tests/Dominator_Tree.test.cpp
       title: tests/Dominator_Tree.test.cpp
-    - icon: ':x:'
-      path: tests/Enumerate_Cliques.test.cpp
-      title: tests/Enumerate_Cliques.test.cpp
     - icon: ':heavy_check_mark:'
       path: tests/Enumerate_Quotients.test.cpp
       title: tests/Enumerate_Quotients.test.cpp
@@ -400,85 +394,82 @@ data:
     - icon: ':heavy_check_mark:'
       path: tests/Furthest_Pair_of_Points.test.cpp
       title: tests/Furthest_Pair_of_Points.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/GCD_Convolution.test.cpp
       title: tests/GCD_Convolution.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/General_Matching.test.cpp
       title: tests/General_Matching.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Inv_of_FPS.test.cpp
       title: tests/Inv_of_FPS.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/LCA.test.cpp
       title: tests/LCA.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/LCM_Convolution.test.cpp
       title: tests/LCM_Convolution.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/LIS.test.cpp
       title: tests/LIS.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Line_Add_Get_Min.test.cpp
       title: tests/Line_Add_Get_Min.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Longest_Common_Substring.test.cpp
       title: tests/Longest_Common_Substring.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Matrix_Det.test.cpp
       title: tests/Matrix_Det.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Matrix_Inv.test.cpp
       title: tests/Matrix_Inv.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Matrix_Product.test.cpp
       title: tests/Matrix_Product.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Matrix_Solve_Linear.test.cpp
       title: tests/Matrix_Solve_Linear.test.cpp
-    - icon: ':x:'
-      path: tests/Maximum_Independent_Set.test.cpp
-      title: tests/Maximum_Independent_Set.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Min_of_Mod_of_Linear.test.cpp
       title: tests/Min_of_Mod_of_Linear.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Minimum_Enclosing_Circle.test.cpp
       title: tests/Minimum_Enclosing_Circle.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Number_of_Subsequences.test.cpp
       title: tests/Number_of_Subsequences.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Number_of_Substrings.test.cpp
       title: tests/Number_of_Substrings.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Partition_Function.test.cpp
       title: tests/Partition_Function.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Persistent_Unionfind.test.cpp
       title: tests/Persistent_Unionfind.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Point_Add_Range_Sum.test.cpp
       title: tests/Point_Add_Range_Sum.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Point_Set_Range_Composite.test.cpp
       title: tests/Point_Set_Range_Composite.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Point_Set_Range_Composite_Large.test.cpp
       title: tests/Point_Set_Range_Composite_Large.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Pow_of_FPS.test.cpp
       title: tests/Pow_of_FPS.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Pow_of_Matrix.test.cpp
       title: tests/Pow_of_Matrix.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Primality_Test.test.cpp
       title: tests/Primality_Test.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Primitive_Root.test.cpp
       title: tests/Primitive_Root.test.cpp
-    - icon: ':x:'
+    - icon: ':heavy_check_mark:'
       path: tests/Product_of_Polynomial_Sequence.test.cpp
       title: tests/Product_of_Polynomial_Sequence.test.cpp
     - icon: ':x:'

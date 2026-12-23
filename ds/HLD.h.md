@@ -6,7 +6,7 @@ data:
     path: ds/VirtualTree.h
     title: ds/VirtualTree.h
   _extendedVerifiedWith:
-  - icon: ':x:'
+  - icon: ':heavy_check_mark:'
     path: tests/LCA.test.cpp
     title: tests/LCA.test.cpp
   - icon: ':x:'
@@ -14,7 +14,7 @@ data:
     title: tests/Vertex_Add_Path_Sum.test.cpp
   _isVerificationFailed: true
   _pathExtension: h
-  _verificationStatusIcon: ':x:'
+  _verificationStatusIcon: ':question:'
   attributes:
     links: []
   bundledCode: "#line 1 \"ds/HLD.h\"\ntemplate <class G>\nstruct HLD {\n  const G&\
@@ -62,7 +62,7 @@ data:
   requiredBy:
   - ds/VirtualTree.h
   timestamp: '2026-10-03 15:27:40+00:00'
-  verificationStatus: LIBRARY_ALL_WA
+  verificationStatus: LIBRARY_SOME_WA
   verifiedWith:
   - tests/Vertex_Add_Path_Sum.test.cpp
   - tests/LCA.test.cpp

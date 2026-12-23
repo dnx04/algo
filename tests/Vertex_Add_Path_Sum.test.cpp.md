@@ -1,10 +1,10 @@
 ---
 data:
   _extendedDependsOn:
-  - icon: ':x:'
+  - icon: ':question:'
     path: ds/Fenwick.h
     title: ds/Fenwick.h
-  - icon: ':x:'
+  - icon: ':question:'
     path: ds/HLD.h
     title: ds/HLD.h
   - icon: ':question:'
